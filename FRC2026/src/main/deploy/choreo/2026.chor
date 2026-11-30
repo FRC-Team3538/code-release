@@ -1,0 +1,345 @@
+{
+ "name":"2026",
+ "version":2,
+ "type":"Swerve",
+ "variables":{
+  "expressions":{
+   "BumpVelocity":{
+    "dimension":"LinVel",
+    "var":{
+     "exp":"1.5 m / s",
+     "val":1.5
+    }
+   },
+   "Depot_Entry":{
+    "dimension":"Length",
+    "var":{
+     "exp":"2.5 ft",
+     "val":0.762
+    }
+   },
+   "Field_Length":{
+    "dimension":"Length",
+    "var":{
+     "exp":"16.541 m",
+     "val":16.541
+    }
+   },
+   "Field_Width":{
+    "dimension":"Length",
+    "var":{
+     "exp":"8.0692 m",
+     "val":8.0692
+    }
+   },
+   "IntakeVelocity":{
+    "dimension":"LinVel",
+    "var":{
+     "exp":"1 m / s",
+     "val":1.0
+    }
+   },
+   "X_adj":{
+    "dimension":"Length",
+    "var":{
+     "exp":"0 mm",
+     "val":0.0
+    }
+   },
+   "Y_adj":{
+    "dimension":"Length",
+    "var":{
+     "exp":"0 mm",
+     "val":0.0
+    }
+   }
+  },
+  "poses":{
+   "Bump_AL":{
+    "x":{
+     "exp":"3.6213746070861816 m + X_adj",
+     "val":3.6213746070861816
+    },
+    "y":{
+     "exp":"5.750235080718994 m - 200 mm",
+     "val":5.550235080718994
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "Bump_AR":{
+    "x":{
+     "exp":"Bump_AL.x",
+     "val":3.6213746070861816
+    },
+    "y":{
+     "exp":"2.3682432174682617 m + Y_adj",
+     "val":2.3682432174682617
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "Bump_NL":{
+    "x":{
+     "exp":"5.751570701599121 m + X_adj",
+     "val":5.751570701599121
+    },
+    "y":{
+     "exp":"Bump_AL.y",
+     "val":5.550235080718994
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "Bump_NR":{
+    "x":{
+     "exp":"Bump_NL.x",
+     "val":5.751570701599121
+    },
+    "y":{
+     "exp":"Bump_AR.y",
+     "val":2.3682432174682617
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "CenterLine_A":{
+    "x":{
+     "exp":"8.562470436096191 m + X_adj",
+     "val":8.562470436096191
+    },
+    "y":{
+     "exp":"5.852559566497803 m + Y_adj",
+     "val":5.852559566497803
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "CenterLine_B":{
+    "x":{
+     "exp":"CenterLine_A.x",
+     "val":8.562470436096191
+    },
+    "y":{
+     "exp":"4.66094446182251 m + Y_adj",
+     "val":4.66094446182251
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "CenterLine_C":{
+    "x":{
+     "exp":"CenterLine_A.x",
+     "val":8.562470436096191
+    },
+    "y":{
+     "exp":"3.4129252433776855 m + Y_adj",
+     "val":3.4129252433776855
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "CenterLine_D":{
+    "x":{
+     "exp":"CenterLine_A.x",
+     "val":8.562470436096191
+    },
+    "y":{
+     "exp":"2.210991144180298 m + Y_adj",
+     "val":2.210991144180298
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "Depot":{
+    "x":{
+     "exp":"0.6027266979217529 m + 3 ft + X_adj",
+     "val":1.517126697921753
+    },
+    "y":{
+     "exp":"5.922793865203857 m + Y_adj",
+     "val":5.922793865203857
+    },
+    "heading":{
+     "exp":"-180 deg",
+     "val":-3.141592653589793
+    }
+   },
+   "Ladder":{
+    "x":{
+     "exp":"1.799108862876892 m + X_adj",
+     "val":1.799108862876892
+    },
+    "y":{
+     "exp":"3.7529590129852295 m + Y_adj",
+     "val":3.7529590129852295
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "Outpost":{
+    "x":{
+     "exp":"0.6093740463256836 m + 0.5 ft + X_adj",
+     "val":0.7617740463256836
+    },
+    "y":{
+     "exp":"0.65 m + Y_adj",
+     "val":0.65
+    },
+    "heading":{
+     "exp":"-180 deg",
+     "val":-3.141592653589793
+    }
+   },
+   "Trench_AL":{
+    "x":{
+     "exp":"3.6213746070861816 m + X_adj",
+     "val":3.6213746070861816
+    },
+    "y":{
+     "exp":"7.381532192230225 m + Y_adj",
+     "val":7.381532192230225
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "Trench_AR":{
+    "x":{
+     "exp":"Trench_AL.x",
+     "val":3.6213746070861816
+    },
+    "y":{
+     "exp":"0.7025307416915894 m + Y_adj",
+     "val":0.7025307416915894
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "Trench_NL":{
+    "x":{
+     "exp":"4.45 m + X_adj",
+     "val":4.45
+    },
+    "y":{
+     "exp":"Trench_AL.y",
+     "val":7.381532192230225
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   },
+   "Trench_NR":{
+    "x":{
+     "exp":"Trench_NL.x",
+     "val":4.45
+    },
+    "y":{
+     "exp":"Trench_AR.y",
+     "val":0.7025307416915894
+    },
+    "heading":{
+     "exp":"0 deg",
+     "val":0.0
+    }
+   }
+  }
+ },
+ "config":{
+  "frontLeft":{
+   "x":{
+    "exp":"11.25 in",
+    "val":0.28575
+   },
+   "y":{
+    "exp":"12 in",
+    "val":0.30479999999999996
+   }
+  },
+  "backLeft":{
+   "x":{
+    "exp":"-11.25 in",
+    "val":-0.28575
+   },
+   "y":{
+    "exp":"12 in",
+    "val":0.30479999999999996
+   }
+  },
+  "mass":{
+   "exp":"145 lb",
+   "val":65.77089365
+  },
+  "inertia":{
+   "exp":"6 kg m ^ 2",
+   "val":6.0
+  },
+  "gearing":{
+   "exp":"6",
+   "val":6.0
+  },
+  "radius":{
+   "exp":"1.75 in",
+   "val":0.04445
+  },
+  "vmax":{
+   "exp":"4500 rpm",
+   "val":471.23889803846896
+  },
+  "tmax":{
+   "exp":"0.55 N m",
+   "val":0.55
+  },
+  "cof":{
+   "exp":"1.5",
+   "val":1.5
+  },
+  "bumper":{
+   "front":{
+    "exp":"16.25 in",
+    "val":0.41275
+   },
+   "side":{
+    "exp":"17.25 in",
+    "val":0.43815
+   },
+   "back":{
+    "exp":"16.25 in",
+    "val":0.41275
+   }
+  },
+  "differentialTrackWidth":{
+   "exp":"22 in",
+   "val":0.5588
+  }
+ },
+ "generationFeatures":[],
+ "codegen":{
+  "root":"../../java/frc/robot/generated",
+  "genVars":true,
+  "genTrajData":true,
+  "useChoreoLib":true
+ }
+}

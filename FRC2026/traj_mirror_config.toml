@@ -1,0 +1,39 @@
+choreo_path = "src/main/deploy/choreo"
+field_width = 8.043
+field_height = 16.548
+
+[[mirrors]]
+source = "LB_LineUpForNextStep.traj"
+output = "RB_LineUpForNextStep.traj"
+
+[[mirrors]]
+source = "LBThroughNZ_half_zone.traj"
+output = "RBThroughNZ_half_zone.traj"
+
+[[mirrors]]
+source = "LBThroughNZ_quarter_zone.traj"
+output = "RBThroughNZ_quarter_zone.traj"
+
+[[mirrors]]
+source = "LBThroughNZ_quarter_zone_shorter.traj"
+output = "RBThroughNZ_quarter_zone_shorter.traj"
+
+[[mirrors]]
+source = "LBThroughNZ_full_zone.traj"
+output = "RBThroughNZ_full_zone.traj"
+
+[[mirrors]]
+source = "LBThroughNZ_nearest.traj"
+output = "RBThroughNZ_nearest.traj"
+
+[[mirrors]]
+source = "LBThroughNZ_bubble.traj"
+output = "RBThroughNZ_bubble.traj"
+
+[[mirrors]]
+source = "LB_LineUpForNextStep_Depot.traj"
+output = "RB_LineUpForNextStep_Depot.traj"
+
+[[mirrors]]
+source = "LBThroughNZ_endinNZ.traj"
+output = "RBThroughNZ_endinNZ.traj"
